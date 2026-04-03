@@ -1,0 +1,14 @@
+bin/
+obj/
+out/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userprefs
+.DS_Store
+Dockerfile
+.dockerignore
+*.md
+.git/
+.gitignore
